@@ -18,6 +18,7 @@ macOS desktop pet: Tauri v2 shell forked from coding-agent-pet, Big Blue Fish an
 | Release | Theme | Status | Requirements |
 |---|---|---|---|
 | [v1.0.0](RELEASE/v1.0.0.md) | Stable release | planned | R-P1, R-D1, R-M1 |
+| [v0.9.10](RELEASE/v0.9.10.md) | Yanked serde_core replaced; all dependencies updated (tauri 2.13) | active | R-D1 |
 | [v0.9.9](RELEASE/v0.9.9.md) | serde_json 1.0.157 for RUSTSEC-2026-0649 and -0650 | active | R-D1 |
 | [v0.9.8](RELEASE/v0.9.8.md) | Yanked pin-project-lite replaced with 0.2.19 | active | R-D1 |
 | [v0.9.7](RELEASE/v0.9.7.md) | Show Claude context is a floating window of its own; Show Big Blue Fish always redraws the pet | active | R-X1 |

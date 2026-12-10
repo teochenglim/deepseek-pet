@@ -222,7 +222,6 @@ pub fn run() {
                         }
                     })
                     .icon(icon)
-                    .icon_as_template(false)
                     .build(app)?;
             }
 

@@ -32,7 +32,9 @@ fn ac_0_5_1_tray_icon_present() {
     let png = fs::read(app().join("src-tauri/icons/tray.png")).expect("tray.png missing");
     assert_eq!(&png[..8], b"\x89PNG\r\n\x1a\n");
     let lib = lib_rs();
-    assert!(lib.contains("icons/tray.png") && lib.contains("icon_as_template(false)"));
+    // `.icon(..)` draws the PNG as-is (tauri 2.13 deprecated `icon_as_template(false)`); never `icon_templated`.
+    assert!(lib.contains("icons/tray.png") && lib.contains(".icon(icon)"));
+    assert!(!lib.contains("icon_templated"));
 }
 #[test]
 fn ac_0_5_2_floats_on_top_on_every_space() {
